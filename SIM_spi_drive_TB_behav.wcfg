@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="SIM_spi_drive_TB_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="SIM_spi_drive_TB" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="1588500000fs"></ZoomStartTime>
+      <ZoomEndTime time="2197500001fs"></ZoomEndTime>
+      <Cursor1Time time="2050000000fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="263"></NameColumnWidth>
+      <ValueColumnWidth column_width="134"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="44" />
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/i_clk" type="logic">
+      <obj_property name="ElementShortName">i_clk</obj_property>
+      <obj_property name="ObjectShortName">i_clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/i_rst" type="logic">
+      <obj_property name="ElementShortName">i_rst</obj_property>
+      <obj_property name="ObjectShortName">i_rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/o_spi_clk" type="logic">
+      <obj_property name="ElementShortName">o_spi_clk</obj_property>
+      <obj_property name="ObjectShortName">o_spi_clk</obj_property>
+      <obj_property name="CustomSignalColor">#FF00FF</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/o_spi_cs" type="logic">
+      <obj_property name="ElementShortName">o_spi_cs</obj_property>
+      <obj_property name="ObjectShortName">o_spi_cs</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/o_spi_mosi" type="logic">
+      <obj_property name="ElementShortName">o_spi_mosi</obj_property>
+      <obj_property name="ObjectShortName">o_spi_mosi</obj_property>
+      <obj_property name="CustomSignalColor">#FF00FF</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/i_user_write_data" type="array">
+      <obj_property name="ElementShortName">i_user_write_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">i_user_write_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/r_user_write_data" type="array">
+      <obj_property name="ElementShortName">r_user_write_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">r_user_write_data[7:0]</obj_property>
+      <obj_property name="CustomSignalColor">#FFD700</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/o_user_write_req" type="logic">
+      <obj_property name="ElementShortName">o_user_write_req</obj_property>
+      <obj_property name="ObjectShortName">o_user_write_req</obj_property>
+      <obj_property name="CustomSignalColor">#FF00FF</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/r_write_cnt" type="array">
+      <obj_property name="ElementShortName">r_write_cnt[15:0]</obj_property>
+      <obj_property name="ObjectShortName">r_write_cnt[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      <obj_property name="CustomSignalColor">#FF00FF</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/r_write_cnt" type="array">
+      <obj_property name="ElementShortName">r_write_cnt[15:0]</obj_property>
+      <obj_property name="ObjectShortName">r_write_cnt[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/r_user_op_data" type="array">
+      <obj_property name="ElementShortName">r_user_op_data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">r_user_op_data[31:0]</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/i_spi_miso" type="logic">
+      <obj_property name="ElementShortName">i_spi_miso</obj_property>
+      <obj_property name="ObjectShortName">i_spi_miso</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/i_user_op_data" type="array">
+      <obj_property name="ElementShortName">i_user_op_data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">i_user_op_data[31:0]</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/i_user_op_type" type="array">
+      <obj_property name="ElementShortName">i_user_op_type[1:0]</obj_property>
+      <obj_property name="ObjectShortName">i_user_op_type[1:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/i_user_op_len" type="array">
+      <obj_property name="ElementShortName">i_user_op_len[15:0]</obj_property>
+      <obj_property name="ObjectShortName">i_user_op_len[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/i_user_clk_len" type="array">
+      <obj_property name="ElementShortName">i_user_clk_len[15:0]</obj_property>
+      <obj_property name="ObjectShortName">i_user_clk_len[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/i_user_op_valid" type="logic">
+      <obj_property name="ElementShortName">i_user_op_valid</obj_property>
+      <obj_property name="ObjectShortName">i_user_op_valid</obj_property>
+      <obj_property name="CustomSignalColor">#FF00FF</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/o_user_op_ready" type="logic">
+      <obj_property name="ElementShortName">o_user_op_ready</obj_property>
+      <obj_property name="ObjectShortName">o_user_op_ready</obj_property>
+      <obj_property name="CustomSignalColor">#FF00FF</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/o_user_read_data" type="array">
+      <obj_property name="ElementShortName">o_user_read_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">o_user_read_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/o_user_read_valid" type="logic">
+      <obj_property name="ElementShortName">o_user_read_valid</obj_property>
+      <obj_property name="ObjectShortName">o_user_read_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/ro_spi_clk" type="logic">
+      <obj_property name="ElementShortName">ro_spi_clk</obj_property>
+      <obj_property name="ObjectShortName">ro_spi_clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/ro_spi_cs" type="logic">
+      <obj_property name="ElementShortName">ro_spi_cs</obj_property>
+      <obj_property name="ObjectShortName">ro_spi_cs</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/ro_spi_mosi" type="logic">
+      <obj_property name="ElementShortName">ro_spi_mosi</obj_property>
+      <obj_property name="ObjectShortName">ro_spi_mosi</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/ro_user_ready" type="logic">
+      <obj_property name="ElementShortName">ro_user_ready</obj_property>
+      <obj_property name="ObjectShortName">ro_user_ready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/r_user_op_type" type="array">
+      <obj_property name="ElementShortName">r_user_op_type[1:0]</obj_property>
+      <obj_property name="ObjectShortName">r_user_op_type[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/r_user_op_len" type="array">
+      <obj_property name="ElementShortName">r_user_op_len[15:0]</obj_property>
+      <obj_property name="ObjectShortName">r_user_op_len[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/r_user_clk_len" type="array">
+      <obj_property name="ElementShortName">r_user_clk_len[15:0]</obj_property>
+      <obj_property name="ObjectShortName">r_user_clk_len[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/r_user_data" type="array">
+      <obj_property name="ElementShortName">r_user_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">r_user_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/r_run" type="logic">
+      <obj_property name="ElementShortName">r_run</obj_property>
+      <obj_property name="ObjectShortName">r_run</obj_property>
+      <obj_property name="CustomSignalColor">#FF00FF</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/r_cnt" type="array">
+      <obj_property name="ElementShortName">r_cnt[15:0]</obj_property>
+      <obj_property name="ObjectShortName">r_cnt[15:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      <obj_property name="CustomSignalColor">#FFFF00</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/r_spi_cnt" type="logic">
+      <obj_property name="ElementShortName">r_spi_cnt</obj_property>
+      <obj_property name="ObjectShortName">r_spi_cnt</obj_property>
+      <obj_property name="CustomSignalColor">#FFFF00</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/ro_user_read_data" type="array">
+      <obj_property name="ElementShortName">ro_user_read_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">ro_user_read_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/ro_user_read_valid" type="logic">
+      <obj_property name="ElementShortName">ro_user_read_valid</obj_property>
+      <obj_property name="ObjectShortName">ro_user_read_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/r_run_1d" type="logic">
+      <obj_property name="ElementShortName">r_run_1d</obj_property>
+      <obj_property name="ObjectShortName">r_run_1d</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/w_user_active" type="logic">
+      <obj_property name="ElementShortName">w_user_active</obj_property>
+      <obj_property name="ObjectShortName">w_user_active</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/w_run_negedge" type="logic">
+      <obj_property name="ElementShortName">w_run_negedge</obj_property>
+      <obj_property name="ObjectShortName">w_run_negedge</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/P_DATA_WIDTH" type="array">
+      <obj_property name="ElementShortName">P_DATA_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">P_DATA_WIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/P_OP_LEN" type="array">
+      <obj_property name="ElementShortName">P_OP_LEN[31:0]</obj_property>
+      <obj_property name="ObjectShortName">P_OP_LEN[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/P_READ_DATA_WIDTH" type="array">
+      <obj_property name="ElementShortName">P_READ_DATA_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">P_READ_DATA_WIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/P_CPOL" type="array">
+      <obj_property name="ElementShortName">P_CPOL[31:0]</obj_property>
+      <obj_property name="ObjectShortName">P_CPOL[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/P_CPHL" type="array">
+      <obj_property name="ElementShortName">P_CPHL[31:0]</obj_property>
+      <obj_property name="ObjectShortName">P_CPHL[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/P_OP_TYPE_INS" type="array">
+      <obj_property name="ElementShortName">P_OP_TYPE_INS[31:0]</obj_property>
+      <obj_property name="ObjectShortName">P_OP_TYPE_INS[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/P_OP_READ" type="array">
+      <obj_property name="ElementShortName">P_OP_READ[31:0]</obj_property>
+      <obj_property name="ObjectShortName">P_OP_READ[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/SIM_spi_drive_TB/spi_drive_u0/P_OP_WRITE" type="array">
+      <obj_property name="ElementShortName">P_OP_WRITE[31:0]</obj_property>
+      <obj_property name="ObjectShortName">P_OP_WRITE[31:0]</obj_property>
+   </wvobject>
+</wave_config>

@@ -1,0 +1,9 @@
+#no carry trash
+*.jou
+*.log
+*.cache/
+vivado_project/
+!*.v
+!*.sv
+!*.xci
+!*.tcl
